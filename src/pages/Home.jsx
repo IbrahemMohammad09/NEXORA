@@ -1,18 +1,15 @@
-import React from 'react'
 import Navbar from '../component/Navbar'
 import Herosection from '../sections/Herosection'
 import Oursolutions from '../sections/Oursolutions'
+import Footer from '../component/Footer'
 
-const Home = () => {
-    return (
-        <div>
-            <Navbar />
-            <Herosection />
-            <Oursolutions />
-            
-
-        </div>
-    )
-}
+const Home = () => (
+    <div>
+        <Navbar />
+        <Herosection />
+        <Oursolutions />
+        <Footer />
+    </div>
+)
 
 export default Home

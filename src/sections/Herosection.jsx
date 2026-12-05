@@ -1,71 +1,55 @@
-import React from 'react'
+import { ArrowRight } from 'lucide-react'
+import GlowButton from '../component/GlowButton'
 import logo from '../assets/logo.png'
 
-const Herosection = () => {
-    return (
-        <div className='flex flex-col-reverse md:flex-row items-center justify-center  mb-30 mt-5'>
-            
-            {/* Left side */}
-            <div className='md:mr-14'>
-                <div className='px-6 pb-6'>
-                    <h1 className='text-[40px] md:text-[50px]'>Digital Systems</h1>
-                    <h1 className='text-[40px] md:text-[50px]'>& Software</h1>
-                </div>
-                
-                <div className='px-6 pb-6'>
-                    <p>Secure scalable digital technologies to power</p>
-                    <p>modern platforms & enterprises.</p>
-                </div>
-                
-                <div className='px-6 pb-2'>
-                    <button className="
-                        relative 
-                        px-8 py-2 
-                        text-white text-xl font-medium 
-                        rounded-xl
-                        border border-emerald-500/30 
-                        shadow-[0_0_15px_rgba(16,185,129,0.1)]
-                        transition-all duration-300 ease-in-out
-                        hover:border-emerald-400 
-                        hover:shadow-[0_0_25px_rgba(52,211,153,0.4)]
-                        hover:scale-105
-                        active:scale-95
-                        before:absolute before:inset-0 before:rounded-xl 
-                        before:bg-gradient-to-b before:from-white/10 before:to-transparent 
-                        before:pointer-events-none
-                        bg-gradient-to-t from-green-400/10 to-green-400/40
-                    ">
-                        Get Started
-                    </button>
-                </div>
-            </div>
+const Herosection = () => (
+    <section className="flex flex-col-reverse md:flex-row items-center justify-center gap-10 md:gap-28 px-6 mt-10 mb-32">
+        {/* Left side */}
+        <div className="text-center md:text-left max-w-xl">
+            <span className="inline-flex items-center gap-2 mb-6 px-4 py-1 text-sm rounded-full border border-[#94f6db]/30 bg-[#94f6db]/10 text-[#94f6db]">
+                <span className="w-2 h-2 rounded-full bg-[#94f6db] animate-pulse" />
+                Digital Systems & Software
+            </span>
 
-            {/* Right side */}
-            <div className="relative md:ml-14 flex items-center justify-center group">
+            <h1 className="text-4xl md:text-6xl font-bold leading-tight tracking-tight">
+                Build{' '}
+                <span className="bg-gradient-to-r from-[#94f6db] to-emerald-400 bg-clip-text text-transparent">
+                    scalable
+                </span>{' '}
+                digital platforms
+            </h1>
 
-                {/* 1. Soft backglow effect */}
-                <div className="absolute w-64 h-64 bg-[#94f6db]/10 blur-[80px] rounded-full animate-pulse"></div>
+            <p className="mt-6 text-lg text-gray-300/90 leading-relaxed">
+                Secure, scalable digital technologies to power modern platforms and enterprises.
+            </p>
 
-                {/* 2. Circular lines around the logo */}
-                {/* Dotted outer ring */}
-                <div className="absolute w-[90%] h-[90%] md:w-[120%] md:h-[120%] border border-[#94f6db]/20 rounded-full border-dashed animate-[spin_10s_linear_infinite] opacity-50"></div>
-
-                {/* Thinner inner ring */}
-                <div className="absolute w-[95%] h-[95%] md:w-[100%] md:h-[100%] border border-[#94f6db]/10 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
-
-                {/* 3. Radial lines (Light laser) appearing on hover/active */}
-                <div className="absolute inset-0 md:inset-[-20px] border-l-2 border-[#94f6db]/0 group-hover:border-[#94f6db]/30 transition-all duration-700 rounded-full rotate-45"></div>
-                <div className="absolute inset-0 md:inset-[-20px] border-r-2 border-[#94f6db]/0 group-hover:border-[#94f6db]/30 transition-all duration-700 rounded-full -rotate-45"></div>
-
-                {/* 4. Primary Logo Image */}
-                <img
-                    className="relative z-10 h-80 w-100 object-contain drop-shadow-[0_0_20px_rgba(148,246,219,0.4)] transition-transform duration-500 group-hover:scale-110"
-                    src={logo}
-                    alt="Logo"
-                />
+            <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+                <GlowButton className="flex items-center gap-2 px-8 py-3 text-lg">
+                    Get Started <ArrowRight size={20} />
+                </GlowButton>
+                <button
+                    type="button"
+                    className="px-8 py-3 text-lg rounded-xl border border-white/15 text-gray-200 transition-all duration-300 hover:border-white/40 hover:bg-white/5"
+                >
+                    Our Solutions
+                </button>
             </div>
         </div>
-    )
-}
+
+        {/* Right side */}
+        <div className="relative flex items-center justify-center group">
+            <div className="absolute w-64 h-64 bg-[#94f6db]/10 blur-[80px] rounded-full animate-pulse" />
+            <div className="absolute w-[90%] h-[90%] md:w-[120%] md:h-[120%] border border-[#94f6db]/20 rounded-full border-dashed animate-[spin_10s_linear_infinite] opacity-50" />
+            <div className="absolute w-[95%] h-[95%] md:w-[100%] md:h-[100%] border border-[#94f6db]/10 rounded-full animate-[spin_15s_linear_infinite_reverse]" />
+            <div className="absolute inset-0 md:inset-[-20px] border-l-2 border-[#94f6db]/0 group-hover:border-[#94f6db]/30 transition-all duration-700 rounded-full rotate-45" />
+            <div className="absolute inset-0 md:inset-[-20px] border-r-2 border-[#94f6db]/0 group-hover:border-[#94f6db]/30 transition-all duration-700 rounded-full -rotate-45" />
+            <img
+                className="relative z-10 h-64 md:h-80 w-auto object-contain drop-shadow-[0_0_20px_rgba(148,246,219,0.4)] transition-transform duration-500 group-hover:scale-110"
+                src={logo}
+                alt="NEXORA logo"
+            />
+        </div>
+    </section>
+)
 
 export default Herosection

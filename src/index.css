@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Open Sans", system-ui, sans-serif;
+  background: #000;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(148, 246, 219, 0.3);
+  color: #fff;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #050807; }
+::-webkit-scrollbar-thumb { background: #0e6157; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #94f6db; }
