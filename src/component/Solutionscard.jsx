@@ -3,7 +3,7 @@ import GlowButton from './GlowButton'
 
 const SolutionsCard = () => (
     <div className="flex flex-row flex-wrap justify-center overflow-hidden">
-        {solutions.map(({ title, description, cardIcon: Icon }) => (
+        {solutions.map(({ slug, title, description, cardIcon: Icon }) => (
             <div
                 key={title}
                 className="group mb-8 relative p-[1px] rounded-2xl
@@ -21,7 +21,7 @@ const SolutionsCard = () => (
                     <p className="text-gray-400 mt-3 mb-6 transition-colors group-hover:text-gray-200">
                         {description}
                     </p>
-                    <GlowButton>Learn More</GlowButton>
+                    <GlowButton to={`/services/${slug}`}>Learn More</GlowButton>
                 </div>
             </div>
         ))}

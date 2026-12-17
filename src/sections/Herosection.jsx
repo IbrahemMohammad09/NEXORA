@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import GlowButton from '../component/GlowButton'
 import logo from '../assets/logo.png'
@@ -24,15 +25,10 @@ const Herosection = () => (
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
-                <GlowButton className="flex items-center gap-2 px-8 py-3 text-lg">
+                <GlowButton to="/contact" className="inline-flex items-center gap-2 px-8 py-3 text-lg">
                     Get Started <ArrowRight size={20} />
                 </GlowButton>
-                <button
-                    type="button"
-                    className="px-8 py-3 text-lg rounded-xl border border-white/15 text-gray-200 transition-all duration-300 hover:border-white/40 hover:bg-white/5"
-                >
-                    Our Solutions
-                </button>
+                <Link to="/services" className="px-8 py-3 text-lg rounded-xl border border-white/15 text-gray-200 transition-all duration-300 hover:border-white/40 hover:bg-white/5">Our Solutions</Link>
             </div>
         </div>
 

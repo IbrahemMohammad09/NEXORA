@@ -18,7 +18,7 @@ const Oursolutions = () => (
             <h2 className="text-[24px] md:text-[40px] leading-tight mb-8 text-white">
                 Automate Your Business
             </h2>
-            <GlowButton>Get Started</GlowButton>
+            <GlowButton to="/contact">Get Started</GlowButton>
         </div>
     </section>
 )
